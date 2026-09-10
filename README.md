@@ -1,14 +1,44 @@
 <div align="center">
 
 ```
-╔══════════════════════════════════════════════════════════════╗
-║                                                                ║
-║     █▀▀█ █▀▀▄ ░▀░ ▀▀█▀▀ █░░█ █▀▀█    █▀▀ ░▀░ █▀▀▄ █▀▀▀ █░░█    ║
-║     █▄▄█ █░░█ ▀█▀ ░░█░░ █▄▄█ █▄▄█    ▀▀█ ▀█▀ █░░█ █░▀█ █▀▀█    ║
-║     ▀░░▀ ▀▀▀░ ▀▀▀ ░░▀░░ ▄▄▄█ ▀░░▀    ▀▀▀ ▀▀▀ ▀░░▀ ▀▀▀▀ ▀░░▀    ║
-║                                                                ║
-╚══════════════════════════════════════════════════════════════╝
+╔════════════════════════════════════════════════════════════════╗
+║   INTERNAL SECURITY ADVISORY          REF: SOC-ALERT-2027-0042   ║
+║   CLASSIFICATION: TLP:CLEAR                                      ║
+╚════════════════════════════════════════════════════════════════╝
+
+  SEVERITY ........... CRITICAL  (CVSS 9.8)
+  CATEGORY ........... THREAT ACTOR PROFILE — VERIFIED
+  STATUS ............. CONTAINED & COOPERATIVE
+  FIRST OBSERVED ..... 2023, VIT NETWORK PERIMETER
+
+  ── SUBJECT IDENTIFIED ─────────────────────────────────────────
+  │
+  │   NAME  : ADITYA SINGH
+  │   ALIAS : root@vit-cyber
+  │   ROLE  : B.Tech CSE — Cyber Security & Digital Forensics
+  │
+  ── INDICATORS OF COMPROMISE (IoC) ─────────────────────────────
+  │
+  │   [✓] Persistent presence across C++20 codebases
+  │   [✓] Anomalous proficiency in raw packet-level analysis
+  │   [✓] Recurrent deployment of multithreaded payloads
+  │   [✓] Unauthorized levels of REST API orchestration
+  │   [✓] Elevated clearance — GPA 7.54, Blue Team division
+  │
+  ── ANALYST NOTES ───────────────────────────────────────────────
+  │
+  │   Subject exhibits no hostile intent. Behavior consistent
+  │   with a builder, not a breaker. Recommend immediate
+  │   collaboration rather than containment.
+  │
+  └────────────────────────────────────────────────────────────
+
+  DISPOSITION: ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ RECRUIT
 ```
+
+<p align="center">
+  <code>[ CYBER SECURITY ]</code> :: <code>[ DIGITAL FORENSICS ]</code> :: <code>[ BLUE TEAM OPERATIVE ]</code>
+</p>
 
 ### `whoami` → **Aditya Singh**
 #### `B.Tech CSE — Cyber Security & Digital Forensics @ VIT`
