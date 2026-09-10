@@ -1,12 +1,166 @@
-- 👋 Hi, I’m @AdityaSingh-VIT
-- 👀 I’m interested in  I'm passionate about exploring new technologies.
-- 🌱 I’m currently  I'm diving deep into Data Structures and Algorithms (DSA) with Java, which has been a thrilling journey so far.
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me adityasingh.werken@gmail.com
-- 😄 Pronouns:HE/HIM
-- ⚡ Fun fact: water's wet
+<div align="center">
 
-<!---
-AdityaSingh-VIT/AdityaSingh-VIT is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+```
+   ▄████████ ████████▄   ▄█      ███         ▄██   ▄      ▄████████    ▄████████ 
+  ███    ███ ███   ▀███ ███  ▀█████████▄     ███   ██▄   ███    ███   ███    ███ 
+  ███    ███ ███    ███ ███▌    ▀███▀▀██     ███▄▄▄███   ███    ███   ███    █▀  
+  ███    ███ ███    ███ ███▌     ███   ▀     ▀▀▀▀▀▀███  ▄███▄▄▄▄██▀   ███        
+▀███████████ ███    ███ ███▌     ███         ▄██   ███ ▀▀███▀▀▀▀▀   ▀███████████ 
+  ███    ███ ███    ███ ███      ███         ███   ███ ▀███████████          ███ 
+  ███    ███ ███   ▄███ ███      ███         ███   ███   ███    ███    ▄█    ███ 
+  ███    █▀  ████████▀  █▀      ▄████▀        ▀█████▀    ███    ███  ▄████████▀  
+                                                           ███    ███             
+```
+
+### `whoami` → **Aditya Singh**
+#### `B.Tech CSE — Cyber Security & Digital Forensics @ VIT`
+
+<br>
+
+![Static Badge](https://img.shields.io/badge/STATUS-ACTIVE_DEFENSE-00ff41?style=for-the-badge&logo=shieldsdotio&logoColor=black&labelColor=0d1117)
+![Static Badge](https://img.shields.io/badge/ROLE-BLUE_TEAM-00ff41?style=for-the-badge&labelColor=0d1117)
+![Static Badge](https://img.shields.io/badge/CLEARANCE-GPA_7.54-00ff41?style=for-the-badge&labelColor=0d1117)
+
+[![Email](https://img.shields.io/badge/-adityasingh.werken@gmail.com-0d1117?style=flat-square&logo=gmail&logoColor=00ff41)](mailto:adityasingh.werken@gmail.com)
+[![Phone](https://img.shields.io/badge/-%2B91_9026314280-0d1117?style=flat-square&logo=whatsapp&logoColor=00ff41)](tel:+919026314280)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=00ff41)](#)
+[![GitHub](https://img.shields.io/badge/-GitHub-0d1117?style=flat-square&logo=github&logoColor=00ff41)](#)
+
+</div>
+
+---
+
+```bash
+root@aditya:~# cat /etc/profile/summary.txt
+```
+
+> Computer Science & Engineering student specializing in **Cyber Security & Digital Forensics**,
+> building multithreaded, high-performance systems in **C++** and automated security-analysis
+> tooling in **Python**. Strong foundation in network protocols, secure coding, and scalable
+> system design — with a track record of shipping working, well-documented projects.
+
+---
+
+## `nmap -sV --scripts=skills aditya.dev`
+
+```
+PORT      STATE   SERVICE              VERSION
+------------------------------------------------------------
+21/lang   open    languages            C++20, JavaScript, HTML, CSS
+80/frwk   open    frameworks           libcurl, nlohmann/json, libpcap, chrono
+443/sec   open    security-concepts    Intrusion/Anomaly Detection, Raw Sockets,
+                                        Network Protocol Parsing (Ethernet/IP/TCP/UDP),
+                                        Bitwise Operations
+8080/sys  open    systems              Multithreading, REST APIs
+9090/cld  open    cloud                AWS (Global Architecture, Compute, Storage,
+                                        Elastic Beanstalk, Fargate), Netlify
+------------------------------------------------------------
+```
+
+<div align="center">
+
+![C++](https://img.shields.io/badge/C%2B%2B20-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Packet_Analysis-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+</div>
+
+---
+
+## `> exec --deployed_payloads`
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🛰️ Multi-Agent Software Orchestration Engine
+**`C++20 · libcurl · nlohmann/json · Multithreading`**
+
+Architected a high-performance, multithreaded orchestration engine implementing hierarchical task delegation across sub-agents via the Claude Sonnet REST API. Asynchronous worker threads + non-blocking JSON pipelines run Frontend, Backend, and Integration sub-agents concurrently — cutting sequential execution time and automating modular code generation from natural-language prompts.
+
+`[STATUS: OPERATIONAL]`
+
+</td>
+<td width="50%" valign="top">
+
+### 🛡️ High-Performance Network Packet Analyzer & IDS
+**`C++ · libpcap · Raw Sockets · Multithreading`**
+
+Custom packet analyzer capturing live TCP/IP traffic at the driver level. Manual Ethernet / IP / TCP / UDP header parsing with bitwise operations minimizes latency and prevents frame drops under high throughput. Threshold-based anomaly detection flags SYN-flood patterns and unauthorized port scans in real time.
+
+`[STATUS: MONITORING]`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🍽️ Desi Delight Restaurant Web App
+**`HTML · CSS · JavaScript · Netlify`**
+
+Responsive, feature-rich restaurant platform with an intuitive, mobile-friendly UI, dynamic menus, and optimized front-end components. Deployed on Netlify with optimized asset delivery for fast load times and high availability.
+
+`[STATUS: LIVE]` — [`./deploy --view-demo`](#)
+
+</td>
+<td width="50%" valign="top">
+
+### 📡 More incoming...
+**`recon in progress`**
+
+```
+[+] scanning for new targets
+[+] compiling next module
+[ ] awaiting deployment
+```
+
+</td>
+</tr>
+</table>
+
+---
+
+## `cat /var/log/education.log`
+
+```
+[2023 - 2027] VELLORE INSTITUTE OF TECHNOLOGY
+              B.Tech — Computer Science & Engineering
+              Specialization: Cyber Security & Digital Forensics
+              GPA: 7.54 / 10.0
+
+              Coursework: Cryptography | Network Security | Secure Coding
+                          Digital Forensics | Data Structures & Algorithms
+```
+
+---
+
+## `gpg --verify certifications.asc`
+
+| Certificate | Issuer |
+|---|---|
+| ✅ Generative AI Fundamentals | IBM |
+| ✅ Google IT Support Professional Certificate | Google |
+| ✅ Computer Networking (Bits and Bytes) | Coursera / Google |
+| ✅ Blockchain Architecture & Applications | NPTEL |
+
+---
+
+<div align="center">
+
+### `ping aditya.dev`
+
+**64 bytes from Aditya Singh: time=instant | always open to collab on security tooling, systems programming & forensics research**
+
+[![Email](https://img.shields.io/badge/EMAIL_ME-adityasingh.werken@gmail.com-00ff41?style=for-the-badge&logo=protonmail&logoColor=black&labelColor=0d1117)](mailto:adityasingh.werken@gmail.com)
+
+```
+root@aditya:~# exit
+> connection closed. session logged.
+```
+
+![Profile Views](https://komarev.com/ghpvc/?username=adityasingh&style=for-the-badge&color=00ff41&label=TRANSMISSIONS+RECEIVED)
+
+</div>
