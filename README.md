@@ -23,7 +23,7 @@
   │   [✓] Anomalous proficiency in raw packet-level analysis
   │   [✓] Recurrent deployment of multithreaded payloads
   │   [✓] Unauthorized levels of REST API orchestration
-  │   [✓] Elevated clearance — GPA 7.54, Blue Team division
+  │   [✓] Elevated clearance — CGPA 7.65, Blue Team division
   │
   ── ANALYST NOTES ───────────────────────────────────────────────
   │
@@ -47,7 +47,7 @@
 
 ![Static Badge](https://img.shields.io/badge/STATUS-ACTIVE_DEFENSE-00ff41?style=for-the-badge&logo=shieldsdotio&logoColor=black&labelColor=0d1117)
 ![Static Badge](https://img.shields.io/badge/ROLE-BLUE_TEAM-00ff41?style=for-the-badge&labelColor=0d1117)
-![Static Badge](https://img.shields.io/badge/CLEARANCE-GPA_7.54-00ff41?style=for-the-badge&labelColor=0d1117)
+![Static Badge](https://img.shields.io/badge/CLEARANCE-GPA_7.65-00ff41?style=for-the-badge&labelColor=0d1117)
 
 [![Email](https://img.shields.io/badge/-adityasingh.werken@gmail.com-0d1117?style=flat-square&logo=gmail&logoColor=00ff41)](mailto:adityasingh.werken@gmail.com)
 [![Phone](https://img.shields.io/badge/-%2B91_9026314280-0d1117?style=flat-square&logo=whatsapp&logoColor=00ff41)](tel:+919026314280)
@@ -157,7 +157,7 @@ Responsive, feature-rich restaurant platform with an intuitive, mobile-friendly 
 [2023 - 2027] VELLORE INSTITUTE OF TECHNOLOGY
               B.Tech — Computer Science & Engineering
               Specialization: Cyber Security & Digital Forensics
-              GPA: 7.54 / 10.0
+              GPA: 7.65 / 10.0
 
               Coursework: Cryptography | Network Security | Secure Coding
                           Digital Forensics | Data Structures & Algorithms
@@ -172,6 +172,7 @@ Responsive, feature-rich restaurant platform with an intuitive, mobile-friendly 
 | ✅ Generative AI Fundamentals | IBM | [Verify →](https://courses.adroitprolearn.skillsnetwork.site/certificates/e92b39f32b3c4cd1b0ba9f39ec044754) |
 | ✅ Google IT Support Professional Certificate | Google | [Verify →](https://www.credly.com/badges/15ecbdb3-3375-4b64-9302-12e5798ca446/public_url) |
 | ✅ Computer Networking (Bits and Bytes) | Coursera / Google | [Verify →](https://www.coursera.org/account/accomplishments/verify/4BK9GL47ZM9G) |
+| ✅ Entrepreneurship | NPTEL | [Verify →](https://drive.google.com/file/d/1wkiWqq9d8IeCNsSoZAl5OuGMLK0rul9Y/view?usp=sharing) |
 | ✅ Blockchain Architecture & Applications | NPTEL | [Verify →](https://drive.google.com/file/d/1WcRJahNdDVaZxBKhV2BvSSXD1ADfnEC2/view) |
 
 ---
