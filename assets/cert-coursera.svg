@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 130" width="100%" role="img" aria-label="Computer Networking Bits and Bytes Coursera Certificate">
+  <defs>
+    <linearGradient id="cbg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#151933"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      @keyframes glow3 { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+      .vdot { animation: glow3 2.2s ease-in-out 0.8s infinite; }
+    </style>
+  </defs>
+  <rect x="1.5" y="1.5" width="427" height="127" rx="12" fill="url(#cbg3)" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="1.5" y="1.5" width="427" height="3.5" rx="2" fill="#818cf8"/>
+
+  <!-- Issuer pill -->
+  <rect x="20" y="20" width="96" height="22" rx="6" fill="#1b1c3c" stroke="#818cf8" stroke-opacity="0.5"/>
+  <text x="34" y="35" class="mono" font-size="11.5" font-weight="700" fill="#a5b4fc">COURSERA</text>
+
+  <!-- Verified status -->
+  <circle class="vdot" cx="298" cy="31" r="4" fill="#38bdf8"/>
+  <text x="410" y="35" text-anchor="end" class="mono" font-size="11" fill="#38bdf8">VERIFY CERT ↗</text>
+
+  <!-- Title -->
+  <text x="20" y="72" class="sans" font-size="17" font-weight="700" fill="#f8fafc">
+    Computer Networking (Bits &amp; Bytes)
+  </text>
+  <text x="20" y="98" class="sans" font-size="12.5" fill="#94a3b8">
+    Coursera • TCP/IP, DNS, Routing &amp; OSI Fundamentals
+  </text>
+</svg>

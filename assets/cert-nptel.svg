@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 130" width="100%" role="img" aria-label="NPTEL Entrepreneurship Certificate">
+  <defs>
+    <linearGradient id="cbg4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#1b172c"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      @keyframes glow4 { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+      .vdot { animation: glow4 2.2s ease-in-out 1.2s infinite; }
+    </style>
+  </defs>
+  <rect x="1.5" y="1.5" width="427" height="127" rx="12" fill="url(#cbg4)" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="1.5" y="1.5" width="427" height="3.5" rx="2" fill="#f472b6"/>
+
+  <!-- Issuer pill -->
+  <rect x="20" y="20" width="76" height="22" rx="6" fill="#2c162b" stroke="#f472b6" stroke-opacity="0.5"/>
+  <text x="34" y="35" class="mono" font-size="11.5" font-weight="700" fill="#f472b6">NPTEL</text>
+
+  <!-- Verified status -->
+  <circle class="vdot" cx="308" cy="31" r="4" fill="#f472b6"/>
+  <text x="410" y="35" text-anchor="end" class="mono" font-size="11" fill="#f472b6">VIEW CERT ↗</text>
+
+  <!-- Title -->
+  <text x="20" y="72" class="sans" font-size="17" font-weight="700" fill="#f8fafc">
+    Entrepreneurship
+  </text>
+  <text x="20" y="98" class="sans" font-size="12.5" fill="#94a3b8">
+    NPTEL • Verified Course Completion Certificate
+  </text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 54" width="100%" role="img" aria-label="Featured Projects">
+  <defs>
+    <linearGradient id="hbg2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#111b30"/>
+    </linearGradient>
+    <linearGradient id="flowMulti2" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="440" y2="0" spreadMethod="repeat">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="25%" stop-color="#818cf8"/>
+      <stop offset="50%" stop-color="#f472b6"/>
+      <stop offset="75%" stop-color="#00f5d4"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      @keyframes pulseNode { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.45; transform: scale(0.82); } }
+      @keyframes flowLine2 { 0% { transform: translateX(0); } 100% { transform: translateX(-440px); } }
+      .node { transform-box: fill-box; transform-origin: center; animation: pulseNode 2s ease-in-out infinite; }
+      .flow { animation: flowLine2 4.5s linear infinite; }
+    </style>
+    <clipPath id="hc2"><rect x="1" y="1" width="878" height="52" rx="10"/></clipPath>
+  </defs>
+  <g clip-path="url(#hc2)">
+    <rect x="1" y="1" width="878" height="52" rx="10" fill="url(#hbg2)" stroke="#1e293b" stroke-width="1.2"/>
+    <rect class="flow" x="0" y="50" width="1320" height="3" fill="url(#flowMulti2)"/>
+
+    <!-- Animated diamond / node icon -->
+    <rect x="16" y="13" width="28" height="26" rx="6" fill="#0d192b" stroke="#38bdf8" stroke-opacity="0.55"/>
+    <polygon class="node" points="30,18 37,26 30,34 23,26" fill="none" stroke="#38bdf8" stroke-width="1.8"/>
+    <circle class="node" cx="30" cy="26" r="2.2" fill="#00f5d4"/>
+
+    <text x="56" y="32" class="sans" font-size="18" font-weight="700" fill="#f8fafc" letter-spacing="0.4">
+      FEATURED PROJECTS
+    </text>
+    <text x="860" y="30" text-anchor="end" class="mono" font-size="11.5" fill="#64748b">
+      02 // SYSTEMS &amp; DEPLOYMENTS
+    </text>
+  </g>
+</svg>

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 170" width="100%" role="img" aria-label="Crew AI: Multi-Agent Software Orchestration Engine">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#111a2e"/>
+    </linearGradient>
+    <linearGradient id="accentCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f5d4"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      @keyframes ping {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes flow {
+        0% { stroke-dashoffset: 60; }
+        100% { stroke-dashoffset: 0; }
+      }
+      .dot { animation: ping 2.1s ease-in-out infinite; }
+      .wire { stroke-dasharray: 8 12; animation: flow 2.4s linear infinite; }
+    </style>
+  </defs>
+
+  <rect x="1.5" y="1.5" width="877" height="167" rx="14" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="1.5" y="24" width="4" height="122" rx="2" fill="url(#accentCyan)"/>
+
+  <!-- Header & Action Pill -->
+  <circle class="dot" cx="32" cy="36" r="5" fill="#00f5d4"/>
+  <text x="46" y="41" class="sans" font-size="20" font-weight="700" fill="#f8fafc">
+    Crew AI: Multi-Agent Software Orchestration Engine
+  </text>
+
+  <g transform="translate(682, 21)">
+    <rect x="0" y="0" width="172" height="28" rx="14" fill="#0f293a" stroke="#00f5d4" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="86" y="18.5" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#00f5d4">VIEW ON RENDER  ↗</text>
+  </g>
+
+  <!-- Summary bullets from resume -->
+  <text x="32" y="74" class="sans" font-size="13.5" fill="#cbd5e1">
+    • Multithreaded C++ orchestration engine delegating hierarchical tasks across sub-agents via Groq REST API
+  </text>
+  <text x="32" y="98" class="sans" font-size="13.5" fill="#cbd5e1">
+    • Async worker threads + non-blocking nlohmann/json pipelines running Frontend, Backend &amp; Integration agents concurrently
+  </text>
+
+  <!-- Tech stack pills -->
+  <g transform="translate(32, 122)">
+    <rect x="0" y="0" width="54" height="24" rx="6" fill="#0f172a" stroke="#334155"/>
+    <text x="13" y="16" class="mono" font-size="11.5" fill="#38bdf8">C++</text>
+
+    <rect x="64" y="0" width="76" height="24" rx="6" fill="#0f172a" stroke="#334155"/>
+    <text x="12" y="16" class="mono" font-size="11.5" fill="#38bdf8" transform="translate(64,0)">libcurl</text>
+
+    <rect x="150" y="0" width="120" height="24" rx="6" fill="#0f172a" stroke="#334155"/>
+    <text x="11" y="16" class="mono" font-size="11.5" fill="#00f5d4" transform="translate(150,0)">Multithreading</text>
+
+    <rect x="280" y="0" width="116" height="24" rx="6" fill="#0f172a" stroke="#334155"/>
+    <text x="11" y="16" class="mono" font-size="11.5" fill="#a5b4fc" transform="translate(280,0)">nlohmann/json</text>
+
+    <rect x="406" y="0" width="88" height="24" rx="6" fill="#0f172a" stroke="#334155"/>
+    <text x="450" y="16" text-anchor="middle" class="mono" font-size="11.5" fill="#cbd5e1">Groq API</text>
+  </g>
+
+  <!-- Mini animated agent topology on bottom-right -->
+  <g transform="translate(720, 114)" fill="none" stroke-width="1.4">
+    <path class="wire" d="M 15 20 L 65 8 M 15 20 L 65 20 M 15 20 L 65 32" stroke="#38bdf8"/>
+    <circle cx="15" cy="20" r="6" fill="#0f172a" stroke="#00f5d4"/>
+    <circle cx="70" cy="8" r="4.5" fill="#0f172a" stroke="#38bdf8"/>
+    <circle cx="70" cy="20" r="4.5" fill="#0f172a" stroke="#00f5d4"/>
+    <circle cx="70" cy="32" r="4.5" fill="#0f172a" stroke="#818cf8"/>
+    <text x="86" y="24" class="mono" font-size="10.5" fill="#64748b">ASYNC</text>
+  </g>
+</svg>
