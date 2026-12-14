@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 32" width="112" height="32" role="img" aria-label="LinkedIn">
+  <rect x="0.75" y="0.75" width="110.5" height="30.5" rx="6" fill="#0b1120" stroke="#00f5d4" stroke-opacity="0.55" stroke-width="1.3"/>
+  <!-- LinkedIn symbol -->
+  <g transform="translate(12, 8.5)" fill="#38bdf8">
+    <path d="M13.6 0H1.4C.6 0 0 .6 0 1.4v12.2c0 .8.6 1.4 1.4 1.4h12.2c.8 0 1.4-.6 1.4-1.4V1.4c0-.8-.6-1.4-1.4-1.4ZM4.5 12.7H2.3V5.6h2.2v7.1ZM3.4 4.7a1.3 1.3 0 1 1 0-2.6 1.3 1.3 0 0 1 0 2.6Zm9.3 8h-2.2V9.2c0-.8 0-1.9-1.1-1.9s-1.3.9-1.3 1.8v3.6H5.9V5.6h2.1v1h.03c.3-.6 1-1.2 2.1-1.2 2.2 0 2.6 1.5 2.6 3.4v3.9Z"/>
+  </g>
+  <text x="36" y="20" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#e2e8f0">LinkedIn</text>
+</svg>

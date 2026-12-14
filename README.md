@@ -7,25 +7,7 @@
 <br/><br/>
 
 <!-- Portfolio & Social Action Bar -->
-<a href="https://portfolio-q7kb.onrender.com" title="Launch Portfolio — Live cursor crosshair, terminal shell & 3D project cards">
-  <img src="https://img.shields.io/badge/Portfolio-Launch_Live_↗-4f46e5?style=for-the-badge&logo=render&logoColor=00f5d4&labelColor=0b1120" alt="Portfolio" title="Open Portfolio on Render" />
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/in/aditya-singh-vit-27-blueteam/" title="Connect with Aditya Singh on LinkedIn (Blue Team & Cyber Security)">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" title="Connect on LinkedIn" />
-</a>
-&nbsp;
-<a href="mailto:adityasingh.werken@gmail.com" title="Send an email to adityasingh.werken@gmail.com">
-  <img src="https://img.shields.io/badge/Email-adityasingh.werken%40gmail.com-0d9488?style=for-the-badge&logo=gmail&logoColor=00f5d4&labelColor=0b1120" alt="Email" title="Email adityasingh.werken@gmail.com" />
-</a>
-&nbsp;
-<a href="https://github.com/AdityaSingh-VIT?tab=repositories" title="Explore AdityaSingh-VIT repositories on GitHub">
-  <img src="https://img.shields.io/badge/GitHub-AdityaSingh--VIT-0284c7?style=for-the-badge&logo=github&logoColor=white&labelColor=0b1120" alt="GitHub" title="Browse Repositories" />
-</a>
-&nbsp;
-<a href="#verified-certifications" title="Jump to verified IBM, Google, Coursera & NPTEL certifications">
-  <img src="https://img.shields.io/badge/Certifications-4_Verified-0369a1?style=for-the-badge&logo=shield&logoColor=38bdf8&labelColor=0b1120" alt="Verified Certifications" title="Jump to Verified Certifications" />
-</a>
+<a href="https://portfolio-q7kb.onrender.com" title="Launch Portfolio — Live cursor crosshair, terminal shell & 3D project cards"><img src="./assets/badge-portfolio.svg" height="32" alt="Portfolio - Launch Live" title="Open Portfolio on Render" /></a>&nbsp;<a href="https://www.linkedin.com/in/aditya-singh-vit-27-blueteam/" title="Connect with Aditya Singh on LinkedIn (Blue Team & Cyber Security)"><img src="./assets/badge-linkedin.svg" height="32" alt="LinkedIn" title="Connect on LinkedIn" /></a>&nbsp;<a href="mailto:adityasingh.werken@gmail.com" title="Send an email to adityasingh.werken@gmail.com"><img src="./assets/badge-email.svg" height="32" alt="Email - adityasingh.werken@gmail.com" title="Email adityasingh.werken@gmail.com" /></a>&nbsp;<a href="https://github.com/AdityaSingh-VIT?tab=repositories" title="Explore AdityaSingh-VIT repositories on GitHub"><img src="./assets/badge-github.svg" height="32" alt="GitHub - AdityaSingh-VIT" title="Browse Repositories" /></a>&nbsp;<a href="#verified-certifications" title="Jump to verified IBM, Google, Coursera & NPTEL certifications"><img src="./assets/badge-certs.svg" height="32" alt="Certifications - 4 Verified" title="Jump to Verified Certifications" /></a>
 
 </div>
 
