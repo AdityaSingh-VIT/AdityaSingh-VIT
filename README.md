@@ -6,9 +6,9 @@
 
 <br/><br/>
 
-<!-- Interactive Portfolio & Social Action Bar -->
-<a href="https://portfolio-q7kb.onrender.com" title="Launch Interactive Cyber Portfolio — Live cursor crosshair, terminal shell & 3D project cards">
-  <img src="https://img.shields.io/badge/Interactive_Portfolio-Launch_Live_↗-818cf8?style=for-the-badge&logo=render&logoColor=white" alt="Interactive Portfolio" title="Open Interactive Portfolio on Render (cursor crosshair & live terminal)" />
+<!-- Portfolio & Social Action Bar -->
+<a href="https://portfolio-q7kb.onrender.com" title="Launch Portfolio — Live cursor crosshair, terminal shell & 3D project cards">
+  <img src="https://img.shields.io/badge/Portfolio-Launch_Live_↗-4f46e5?style=for-the-badge&logo=render&logoColor=00f5d4&labelColor=0b1120" alt="Portfolio" title="Open Portfolio on Render" />
 </a>
 &nbsp;
 <a href="https://www.linkedin.com/in/aditya-singh-vit-27-blueteam/" title="Connect with Aditya Singh on LinkedIn (Blue Team & Cyber Security)">
@@ -16,15 +16,15 @@
 </a>
 &nbsp;
 <a href="mailto:adityasingh.werken@gmail.com" title="Send an email to adityasingh.werken@gmail.com">
-  <img src="https://img.shields.io/badge/Email-adityasingh.werken%40gmail.com-00f5d4?style=for-the-badge&logo=gmail&logoColor=0d1117" alt="Email" title="Email adityasingh.werken@gmail.com" />
+  <img src="https://img.shields.io/badge/Email-adityasingh.werken%40gmail.com-0d9488?style=for-the-badge&logo=gmail&logoColor=00f5d4&labelColor=0b1120" alt="Email" title="Email adityasingh.werken@gmail.com" />
 </a>
 &nbsp;
 <a href="https://github.com/AdityaSingh-VIT?tab=repositories" title="Explore AdityaSingh-VIT repositories on GitHub">
-  <img src="https://img.shields.io/badge/GitHub-AdityaSingh--VIT-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" title="Browse Repositories" />
+  <img src="https://img.shields.io/badge/GitHub-AdityaSingh--VIT-0284c7?style=for-the-badge&logo=github&logoColor=white&labelColor=0b1120" alt="GitHub" title="Browse Repositories" />
 </a>
 &nbsp;
 <a href="#verified-certifications" title="Jump to verified IBM, Google, Coursera & NPTEL certifications">
-  <img src="https://img.shields.io/badge/Certifications-4_Verified-38bdf8?style=for-the-badge&logo=shield&logoColor=0d1117" alt="Verified Certifications" title="Jump to Verified Certifications" />
+  <img src="https://img.shields.io/badge/Certifications-4_Verified-0369a1?style=for-the-badge&logo=shield&logoColor=38bdf8&labelColor=0b1120" alt="Verified Certifications" title="Jump to Verified Certifications" />
 </a>
 
 </div>
